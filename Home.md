@@ -90,3 +90,6 @@ https://cloud.google.com/vision/docs/reference/rest/v1/AnnotateImageRequest
 After creating the app, now deploy the project to google cloud in the cloud project created.
 
 <img width="960" alt="image" src="https://user-images.githubusercontent.com/100692886/163527172-e516cf5d-9527-42b3-b314-24b0aa538ac9.png">
+
+## State of system
+The  SAAS application runs properly and able to detect images
